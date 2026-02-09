@@ -1,0 +1,20 @@
+# Byte-compiled
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Data
+data/*.jpg
+data/*.png
+
+# MLflow
+mlruns/
+
+# DVC
+.dvc/cache/
